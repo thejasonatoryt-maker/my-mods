@@ -1,0 +1,20 @@
+{
+	"schemaVersion": 1,
+	"id": "maceswap",
+	"version": "${version}",
+	"name": "Nator's Pvp Essentials",
+	"description": "Instantly swaps to a mace from your hotbar when you hit something with a sword or axe. Client-side only.",
+	"authors": ["Nator"],
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["com.maceswap.MaceSwapClient"]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*",
+		"natorlib": ">=1.0.0"
+	}
+}
