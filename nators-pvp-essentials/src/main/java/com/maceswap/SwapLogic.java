@@ -2,10 +2,10 @@ package com.maceswap;
 
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.player.LocalPlayer;
+import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.tags.ItemTags;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.Entity;
-import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.TamableAnimal;
 import net.minecraft.world.entity.player.Inventory;
@@ -124,15 +124,16 @@ public final class SwapLogic {
     private static boolean targetAllowed(Entity target) {
         // Players and living mobs only. Armor stands are LivingEntity but not mobs.
         if (!(target instanceof LivingEntity living)) return false;
-        if (target.getType() == EntityType.ARMOR_STAND) return false;
+        String typeId = BuiltInRegistries.ENTITY_TYPE.getKey(target.getType()).toString();
+        if (typeId.equals("minecraft:armor_stand")) return false;
 
         if (SwapConfig.onlyPlayers() && !(target instanceof Player)) return false;
         if (SwapConfig.onlyShielding() && !living.isBlocking()) return false;
 
         if (SwapConfig.ignorePetsVillagers()) {
             if (target instanceof TamableAnimal pet && pet.isTame()) return false;
-            if (target.getType() == EntityType.VILLAGER
-                    || target.getType() == EntityType.WANDERING_TRADER) return false;
+            if (typeId.equals("minecraft:villager")
+                    || typeId.equals("minecraft:wandering_trader")) return false;
         }
         return true;
     }
