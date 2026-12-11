@@ -1,0 +1,19 @@
+{
+	"schemaVersion": 1,
+	"id": "natorlib",
+	"version": "${version}",
+	"name": "Nator's Dependency Library",
+	"description": "Shared helpers for the Nator mods, plus the Control Centre: one screen to manage the settings of every connected mod.",
+	"authors": ["you"],
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["com.natorlib.NatorLib"]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.0",
+		"minecraft": "~26.4",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

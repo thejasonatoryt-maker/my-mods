@@ -1,0 +1,14 @@
+pluginManagement {
+	repositories {
+		maven { name = 'Fabric'; url = 'https://maven.fabricmc.net/' }
+		mavenCentral()
+		gradlePluginPortal()
+	}
+}
+rootProject.name = 'my-mods'
+include 'natorlib'
+include 'block-tracker-table'
+include 'nators-pvp-essentials'
+include 'block-gui-animations'
+include 'nators-auto-eat'
+include 'survival-suite'

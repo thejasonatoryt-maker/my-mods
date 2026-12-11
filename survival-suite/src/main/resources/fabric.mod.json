@@ -1,0 +1,20 @@
+{
+	"schemaVersion": 1,
+	"id": "survivalsuite",
+	"version": "${version}",
+	"name": "Survival Suite",
+	"description": "Client-side survival assistant: daily schedule and reminders (stage 1), more modules to follow. Requires Nator's Dependency Library.",
+	"authors": ["Nator"],
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["com.survivalsuite.SurvivalSuiteClient"]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.0",
+		"minecraft": "~26.4",
+		"java": ">=25",
+		"fabric-api": "*",
+		"natorlib": ">=1.1.0"
+	}
+}

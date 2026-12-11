@@ -1,0 +1,20 @@
+{
+	"schemaVersion": 1,
+	"id": "guianimations",
+	"version": "${version}",
+	"name": "Block GUI Animations",
+	"description": "Plays a different animation every time you open a crafting table, furnace, anvil, chest or any other block GUI. Client-side only. Requires Nator's Dependency Library.",
+	"authors": ["Nator"],
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["com.guianimations.GuiAnimationsClient"]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.0",
+		"minecraft": "~26.4",
+		"java": ">=25",
+		"fabric-api": "*",
+		"natorlib": ">=1.1.0"
+	}
+}

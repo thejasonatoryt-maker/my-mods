@@ -1,0 +1,20 @@
+{
+	"schemaVersion": 1,
+	"id": "natorautoeat",
+	"version": "${version}",
+	"name": "Nator's Auto Eat",
+	"description": "Eats for you when you get hungry. Works with vanilla, modded and server custom food. Client-side only. Requires Nator's Dependency Library.",
+	"authors": ["Nator"],
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["com.natorautoeat.AutoEatClient"]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.0",
+		"minecraft": "~26.4",
+		"java": ">=25",
+		"fabric-api": "*",
+		"natorlib": ">=1.2.0"
+	}
+}
